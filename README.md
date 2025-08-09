@@ -15,3 +15,59 @@ El sistema empleará bucles (while / MIENTRAS) y condicionales (if / SI) para el
 La versión inicial del programa será escrita en pseudocódigo para su posterior implementación en Python.
 
 
+MENÚ PRINCIPAL
+# Paso 1: Inicializar variable de opción
+opción = 0
+
+# Paso 2: Bucle repetitivo que mantiene activo el menú hasta elegir "Salir"
+while opción != 6:
+    # Paso 3: Mostrar opciones del menú
+    print("")
+    print("       MENÚ PRINCIPAL       ")
+    print("")
+    print("1. Registrar usuario")
+    print("2. Consultar datos")
+    print("3. Modificar información")
+    print("4. Eliminar registro")
+    print("5. Generar reporte")
+    print("6. Salir")
+    print("=")
+
+  # Paso 4: Leer la opción del usuario
+   try:
+        opción = int(input("Ingrese una opción: "))
+    except ValueError:
+        print("Debe ingresar un número válido.")
+        opción = 0
+        continue
+
+# Paso 5: Condicionales para cada opción
+  if opción == 1:
+        # Acción para registrar usuario
+        print("<acción registrar usuario>")
+
+  elif opción == 2:
+        # Acción para consultar datos
+        print("<acción consultar datos>")
+
+   elif opción == 3:
+        # Acción para modificar información
+        print("<acción modificar información>")
+
+  elif opción == 4:
+        # Acción para eliminar registro
+        print("<acción eliminar registro>")
+
+  elif opción == 5:
+        # Acción para generar reporte
+        print("<acción generar reporte>")
+
+  elif opción == 6:
+        print("Saliendo del programa...")
+
+  else:
+        print("Opción inválida. Intente nuevamente.")
+
+        
+<img width="1024" height="1536" alt="Diagrama de flujo" src="https://github.com/user-attachments/assets/6f5c17bf-ee63-4472-ac82-f42fff709449" />
+
